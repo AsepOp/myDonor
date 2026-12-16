@@ -1,14 +1,33 @@
 package my.edu.umt.campusconnect.partA
 
+import android.os.Parcel
 import android.os.Parcelable
-import kotlinx.parcelize.Parcelize
 
-@Parcelize
 data class Student(
     val name: String,
     val matric: String,
     val cgpa: Double
-) : Parcelable
+) : Parcelable {
+
+    constructor(parcel: Parcel) : this(
+        parcel.readString().orEmpty(),
+        parcel.readString().orEmpty(),
+        parcel.readDouble()
+    )
+
+    override fun writeToParcel(parcel: Parcel, flags: Int) {
+        parcel.writeString(name)
+        parcel.writeString(matric)
+        parcel.writeDouble(cgpa)
+    }
+
+    override fun describeContents(): Int = 0
+
+    companion object CREATOR : Parcelable.Creator<Student> {
+        override fun createFromParcel(parcel: Parcel): Student = Student(parcel)
+        override fun newArray(size: Int): Array<Student?> = arrayOfNulls(size)
+    }
+}
 
 data class StudentS(
     val name: String,
