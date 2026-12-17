@@ -1,30 +1,28 @@
-# myDonor
+# 🩸 MyDonor
 
-An Android application built with **Kotlin**, **Material Components**, and **ViewBinding** (`my.edu.umt.campusconnect`).
+**MyDonor** is a blood donation web application featuring a donation center map finder, eligibility checker, donation history tracker, Malaysia state blood donation analytics, and donor education.
 
-## 📲 Download APK
-
-Download the latest Android APK directly from the [Releases](https://github.com/AsepOp/myDonor/releases/latest) page:
-- Go to **Releases → Latest** and download `myDonor-debug.apk`
-- Install on an Android device (Android 8.0 / API 26 or higher)
+### 🌐 [Open MyDonor Live Web App](https://asepop.github.io/myDonor/)
 
 ## ✨ Features
 
-- **Explicit Intent (`ExplicitSenderActivity` → `ExplicitReceiverActivity`)** — navigate between activities and pass data explicitly, including `Parcelable` `Student` objects.
-- **Implicit Intent (`ImplicitActivity`)** — trigger system actions using Android implicit intents.
-- **Share Receiver (`ShareReceiverActivity`)** — receive shared content from other Android apps.
+- **Dashboard (`dashboard.html`)** — quick overview of donor activity and navigation.
+- **Donation Center Map (`map.html`)** — locate nearby blood donation centers.
+- **Eligibility Checker (`eligibility.html`)** — interactive questionnaire to check blood donation eligibility.
+- **Donation History (`history.html`)** — log and track past blood donations.
+- **Statistics & Analytics (`statistics.html`)** — visualize blood donation data by state (`blood_donations_state.csv`).
+- **Education (`education.html`)** — blood donation facts, preparation tips, and guidelines.
+- **User Account (`login.html`, `register.html`, `profile.html`, `settings.html`)** — profile management and preferences.
+- **PWA Support (`manifest.json`)** — installable on mobile and desktop browsers.
 
 ## 🛠️ Tech Stack
 
-- **Language:** Kotlin
-- **UI:** AndroidX AppCompat, ConstraintLayout, Material Components, ViewBinding
-- **Build System:** Gradle Kotlin DSL (`compileSdk 37`, `minSdk 26`, `targetSdk 37`)
+- HTML5, CSS3, Vanilla JavaScript
+- Progressive Web App (`manifest.json`)
+- Hosted on GitHub Pages
 
-## 🚀 Run Locally
+## 🚀 Run Locally in VS Code
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/AsepOp/myDonor.git
-   ```
-2. Open the folder in **Android Studio**.
-3. Let Gradle sync, then click **Run** on an emulator or physical Android device.
+1. Open this folder in **Visual Studio Code**.
+2. Install the **Live Server** extension.
+3. Right-click `index.html` and select **Open with Live Server**.
